@@ -286,6 +286,12 @@ footer{font-size:12.5px;color:var(--muted);text-align:center;padding:10px 16px 4
 .ex-no::before{content:"✗";position:absolute;left:2px;color:var(--bad);font-weight:700}
 .ex-no{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--bad) 55%,transparent);color:var(--muted)}
 .tipbox{margin-top:8px;font-size:14px;background:var(--accent-soft);border-radius:8px;padding:7px 10px}
+.panel.support{border-color:color-mix(in srgb,#8a4b2a 35%,var(--line));background:color-mix(in srgb,#c58a4a 8%,var(--surface))}
+.support .sp-a{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap}
+.btn.coffee{background:#8a4b2a;border-color:#8a4b2a;color:#fff;text-decoration:none}
+.btn.coffee:hover{border-color:#8a4b2a;filter:brightness(1.12)}
+.btn.coffee:focus-visible{outline:2px solid #8a4b2a;outline-offset:2px}
+.btn.coffee svg{width:16px;height:16px;flex:none}
 </style>
 </head>
 <body>
@@ -485,6 +491,12 @@ footer{font-size:12.5px;color:var(--muted);text-align:center;padding:10px 16px 4
       <h2>Tentang aplikasi</h2>
       <p class="hint">Semua soal, bacaan, dan contoh di aplikasi ini ditulis orisinal dengan gaya tes TOEFL ITP, bukan soal resmi. Untuk informasi resmi tentang tes, kunjungi <a href="https://www.ets.org/toefl/itp/about" target="_blank" rel="noopener">ets.org/toefl/itp</a>. Progres tersimpan di perangkat ini saja.</p>
       <p class="hint">TOEFL® and TOEFL ITP® are registered trademarks of ETS. This product is not endorsed or approved by ETS.</p>
+    </div>
+
+    <div class="panel support">
+      <h2>Dukung Mini Pocket</h2>
+      <p class="hint">Mini Pocket gratis dan tanpa iklan. Kalau aplikasi ini membantu persiapan tesmu, dukung pengembangannya dengan mentraktir kopi lewat Saweria. Sukarela, berapa pun nilainya.</p>
+      <div class="sp-a"><a class="btn coffee" href="https://saweria.co/adilemadil" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>Traktir kopi</a><span class="hint" style="margin:0">Bisa bayar pakai QRIS dari m-banking, atau e-wallet seperti GoPay, OVO, dan DANA.</span></div>
     </div>
   </section>
 </main>
